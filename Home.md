@@ -1,7 +1,7 @@
 # Welcome to the i-❤️-web-app wiki!
 
-Een webapp voor het bijhouden van de We ♥ Web presentaties, congressen, meet-ups en nieuwe dingen die je geleerd hebt.
-***
+`Een webapp voor het bijhouden van de We ♥ Web presentaties, congressen, meet-ups en nieuwe dingen die je geleerd hebt.`
+
 
 
 * [0.1 Analyseren 🔎](https://github.com/Nazneen05x/i-love-web-app/wiki/0.1--Analyseren-%F0%9F%94%8E)
